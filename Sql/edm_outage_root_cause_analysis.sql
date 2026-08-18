@@ -1,0 +1,15 @@
+create table if not exists edm_outage_root_cause_analysis(
+root_cause_analysis_id bigint not null,
+outage_id bigint null,
+root_cause_category varchar(255) null,
+root_cause_description varchar(255) null,
+affected_component varchar(255) null,
+failure_point varchar(255) null,
+dependency_failure varchar(255) null,
+configuration_issue varchar(255) null,
+infrastructure_issue varchar(255) null,
+appplication_issue varchar(255) null,
+analysis_performed_by varchar(255) null,
+analysis_date varchar(255) null,
+corrective_action varchar(255) null,
+constraint edm_outage_root_cause_analysis_pk primary key(root_cause_analysis_id));
